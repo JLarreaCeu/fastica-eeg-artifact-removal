@@ -18,7 +18,7 @@ Download A01T.gdf from the BCI Competition IV website (data set 2a):
 https://bbci.de/competition/iv/
 The scripts expect this folder structure:
     matlab/      <- these scripts (run them from here)
-    datasets/    <- A01T.gdf and the .mat files the scripts create
+    datasets/    <- BCICIV_2a_gdf/A01T.gdf and the .mat files the scripts create
 
 ## Order of execution
 1. data1 to data6: convert the data, first plots, eye recordings, spectra
